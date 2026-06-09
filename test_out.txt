@@ -1,0 +1,9 @@
+/Users/dhanushmanikanta/Desktop/job_agent/venv/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.7.0) or chardet (7.4.3)/charset_normalizer (3.4.7) doesn't match a supported version!
+  warnings.warn(
+Failed to parse JSON even after cleanup. Raw text snippet: {
+    "tailored_resume": "
+Python Developer
+----------------
+
+Highly motivated and detail-oriented Python developer with 5+ years of experience in designing, developing, and deploying scalable web app...
+{'match_score_before': 80, 'match_score_after': 80, 'keywords_added': [], 'skills_gap': [], 'recommendations': []}

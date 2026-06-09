@@ -1,0 +1,163 @@
+%PDF-1.4
+%����
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+4 0 obj
+<< /Length 2834 >>
+stream
+BT
+/F1 10 Tf
+1 0 0 1 54 724 Tm (Dhanush Manikanta Kandiboina) Tj
+1 0 0 1 54 710 Tm (Phone: +91 8555908557 | Email: dhanushkandiboyina@gmail.com | GitHub: github.com/KDM14) Tj
+1 0 0 1 54 696 Tm (GLOBEkdm14.github.io | LINKEDIN: linkedin.com/in/dhanush-kandiboina) Tj
+1 0 0 1 54 668 Tm (SUMMARY) Tj
+1 0 0 1 54 654 Tm (Results-driven computer science undergraduate with a strong foundation in machine learning,) Tj
+1 0 0 1 54 640 Tm (deep learning,) Tj
+1 0 0 1 54 626 Tm (and data science. Proven track record of developing and deploying end-to-end intelligent) Tj
+1 0 0 1 54 612 Tm (systems for medical) Tj
+1 0 0 1 54 598 Tm (image analysis, fraud detection, and time-series forecasting.) Tj
+1 0 0 1 54 570 Tm (EXPERIENCE) Tj
+1 0 0 1 54 556 Tm (Ambiquest Jul 2025–Dec 2025) Tj
+1 0 0 1 54 542 Tm (Software Engineer Intern India) Tj
+1 0 0 1 54 514 Tm (• Developed VisionWave, a machine learning-based system for forecasting trends from visual data) Tj
+1 0 0 1 54 500 Tm (using) Tj
+1 0 0 1 54 486 Tm (time-series modeling and regression techniques.) Tj
+1 0 0 1 54 472 Tm (• Designed end-to-end pipelines including data preprocessing, feature extraction, and model) Tj
+1 0 0 1 54 458 Tm (training on large-scale) Tj
+1 0 0 1 54 444 Tm (visual datasets.) Tj
+1 0 0 1 54 430 Tm (• Improved prediction accuracy through feature engineering and hyperparameter tuning, enabling) Tj
+1 0 0 1 54 416 Tm (reliable insights) Tj
+1 0 0 1 54 402 Tm (for data-driven decision making.) Tj
+1 0 0 1 54 374 Tm (PROJECTS) Tj
+1 0 0 1 54 346 Tm (OCT Medical Image Analysis Github) Tj
+1 0 0 1 54 332 Tm (Designed a hybrid deep learning framework using U-Net for segmentation and ResNet50 for) Tj
+1 0 0 1 54 318 Tm (classification of retinal) Tj
+1 0 0 1 54 304 Tm (diseases.) Tj
+1 0 0 1 54 290 Tm (Processed over 84,000 OCT images across multiple disease categories with advanced augmentation) Tj
+1 0 0 1 54 276 Tm (techniques.) Tj
+1 0 0 1 54 262 Tm (Achieved 97.4% classification accuracy and a Dicescore of 0.93, improving model generalization) Tj
+1 0 0 1 54 248 Tm (and reliability.) Tj
+1 0 0 1 54 220 Tm (Credit Card Fraud Detection Github) Tj
+1 0 0 1 54 206 Tm (Developed an end-to-end fraud detection pipeline on 284K+ transactions using ML \(Logistic) Tj
+1 0 0 1 54 192 Tm (Regression, Random) Tj
+1 0 0 1 54 178 Tm (Forest, SVM, XGBoost\) and a custom deep learning CCNN model.) Tj
+1 0 0 1 54 164 Tm (Handled extreme class imbalance \(0.17% fraud\) using SMOTE and feature engineering, improving) Tj
+1 0 0 1 54 150 Tm (model learning) Tj
+1 0 0 1 54 136 Tm (and detection capability.) Tj
+1 0 0 1 54 122 Tm (Achieved strong performance with CCNN \(PR-AUC: 0.90, Recall: 92%\), outperforming baseline) Tj
+1 0 0 1 54 108 Tm (models in identifying) Tj
+1 0 0 1 54 94 Tm (fraudulent transactions.) Tj
+1 0 0 1 54 66 Tm (AI Code Review Assistant Github) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2918 >>
+stream
+BT
+/F1 10 Tf
+1 0 0 1 54 738 Tm (Built a production-ready AI system using FastAPI and GitHub Webhook to automate pull request) Tj
+1 0 0 1 54 724 Tm (reviews across) Tj
+1 0 0 1 54 710 Tm (multiple programming languages.) Tj
+1 0 0 1 54 696 Tm (Implemented intelligent code analysis for security vulnerabilities \(SQL injection, XSS\),) Tj
+1 0 0 1 54 682 Tm (performance issues, and best) Tj
+1 0 0 1 54 668 Tm (practice enforcement using a rule-based AI engine.) Tj
+1 0 0 1 54 654 Tm (Developed an interactive dashboard with real-time analytics, code quality scoring, and trend) Tj
+1 0 0 1 54 640 Tm (tracking to improve) Tj
+1 0 0 1 54 626 Tm (developer productivity and coder reliability.) Tj
+1 0 0 1 54 598 Tm (Lung Cancer Detection Github) Tj
+1 0 0 1 54 584 Tm (Built a multi-class lung condition classifier \(Normal/Benign/Malignant\) on the IQ-OTHNCCDCT) Tj
+1 0 0 1 54 570 Tm (scan dataset,) Tj
+1 0 0 1 54 556 Tm (benchmarking Random Forest \(70%\), Custom CNN \(85%\), and ResNet18 transfer learning \(95%) Tj
+1 0 0 1 54 542 Tm (accuracy\).) Tj
+1 0 0 1 54 528 Tm (Implemented preprocessing pipelines \(grayscale, normalization, augmentation\) and evaluated) Tj
+1 0 0 1 54 514 Tm (models using) Tj
+1 0 0 1 54 500 Tm (confusion matrices, classification reports, and Grad-CAM heatmaps for clinical) Tj
+1 0 0 1 54 486 Tm (interpretability.) Tj
+1 0 0 1 54 458 Tm (EDUCATION) Tj
+1 0 0 1 54 430 Tm (Vellore Institute of Technology, Amaravathi, India 2022–Present) Tj
+1 0 0 1 54 416 Tm (B.Tech in Computer Science\(U.G\) GPA:8.73/10) Tj
+1 0 0 1 54 388 Tm (Sasi Junior College, Andhra Pradesh, India 2020–2022) Tj
+1 0 0 1 54 374 Tm (Class XII 95.1%) Tj
+1 0 0 1 54 346 Tm (Sasi E.M. High School, Andhra Pradesh, India 2020) Tj
+1 0 0 1 54 332 Tm (Class X \(SSC\) 100%) Tj
+1 0 0 1 54 304 Tm (SKILLS) Tj
+1 0 0 1 54 276 Tm (Languages: Python, Java, C, C++, SQL) Tj
+1 0 0 1 54 262 Tm (ML&Data: Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Natural) Tj
+1 0 0 1 54 248 Tm (Language Processing,) Tj
+1 0 0 1 54 234 Tm (Time Series Analysis, Feature Engineering) Tj
+1 0 0 1 54 220 Tm (Frameworks&Libraries: TensorFlow, Keras, OpenCV, FastAPI, Scikit-learn, NumPy, Pandas, XGBoost) Tj
+1 0 0 1 54 206 Tm (Cloud&Tools: AWS, Azure, Git, GitHub, MySQL, SQLite, MongoDB, Jupyter Notebook, VSCode) Tj
+1 0 0 1 54 192 Tm (Frontend: HTML5, CSS3, JavaScript, Nodejs, Reactjs) Tj
+1 0 0 1 54 178 Tm (Concepts: Data Structures & Algorithms, DBMS, Operating Systems, Computer Networks, OOPs,) Tj
+1 0 0 1 54 164 Tm (Theory of Computation) Tj
+1 0 0 1 54 136 Tm (CERTIFICATIONS) Tj
+1 0 0 1 54 108 Tm (• AWS Certified Cloud Practitioner \(2025\)) Tj
+1 0 0 1 54 94 Tm (• Oracle Cloud Infrastructure 2025 Certified Data Science Professional) Tj
+1 0 0 1 54 80 Tm (• Microsoft Azure AI-900 Fundamentals \(2024\)) Tj
+1 0 0 1 54 66 Tm (• 6-month offline Data Science & AI/ML program Naresh IT, Hyderabad \(2024\)) Tj
+ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1400 >>
+stream
+BT
+/F1 10 Tf
+1 0 0 1 54 738 Tm (• Oracle Cloud Infrastructure 2025 Certified Generative AI Professional) Tj
+1 0 0 1 54 724 Tm (• Boston IT Solutions - Python for AI Course \(2026\)) Tj
+1 0 0 1 54 696 Tm (ACTIVITIES & LEADERSHIP) Tj
+1 0 0 1 54 668 Tm (• Associative Lead, CSI Chapter Led and managed technical events including hackathons and) Tj
+1 0 0 1 54 654 Tm (coding competitions,) Tj
+1 0 0 1 54 640 Tm (coordinating cross-functional student teams and driving engagement in AI/ML and software) Tj
+1 0 0 1 54 626 Tm (development initiatives.) Tj
+1 0 0 1 54 612 Tm (• Finalist Smart India Hackathon \(SIH\) Competed among thousands of national teams to reach the) Tj
+1 0 0 1 54 598 Tm (final round of) Tj
+1 0 0 1 54 584 Tm (India’s largest government-backed hackathon, developing an engineering solution under) Tj
+1 0 0 1 54 570 Tm (real-world constraints. Also won multiple college-level hackathons, including competitive) Tj
+1 0 0 1 54 556 Tm (24-hour formats.) Tj
+1 0 0 1 54 528 Tm (Publications) Tj
+1 0 0 1 54 500 Tm (• Kandiboina Dhanush Manikanta, Poppoppu Roohan, “A Hybrid Ensemble-Deep Learning Framework for) Tj
+1 0 0 1 54 486 Tm (Credit) Tj
+1 0 0 1 54 472 Tm (Card Fraud Detection under Class Imbalance,” International Journal of Research and Analytical) Tj
+1 0 0 1 54 458 Tm (Reviews \(IJRAR\),) Tj
+1 0 0 1 54 444 Tm (Vol. 13, Issue 2, April 2026, pp. 380–388.) Tj
+ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000154 00000 n 
+0000000203 00000 n 
+0000003089 00000 n 
+0000003215 00000 n 
+0000006185 00000 n 
+0000006311 00000 n 
+0000007763 00000 n 
+trailer
+<< /Size 10 /Root 3 0 R >>
+startxref
+7889
+%%EOF

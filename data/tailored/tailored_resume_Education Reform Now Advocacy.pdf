@@ -1,0 +1,64 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+4 0 obj
+<< /Length 2232 >>
+stream
+BT
+/F1 10 Tf
+1 0 0 1 54 738 Tm (Dhanush Manikanta Kandiboina) Tj
+1 0 0 1 54 724 Tm (Phone: +91 8555908557 | Email: dhanushkandiboyina@gmail.com | GitHub: github.com/KDM14) Tj
+1 0 0 1 54 710 Tm (GLOBE: ekm14.github.io | LINKEDIN: linkedin.com/in/dhanush-kandiboina) Tj
+1 0 0 1 54 682 Tm (SUMMARY) Tj
+1 0 0 1 54 668 Tm (Results-driven communications professional with a strong foundation in writing, digital) Tj
+1 0 0 1 54 654 Tm (campaigns, and media relations. Proven track record of building durable relationships with) Tj
+1 0 0 1 54 640 Tm (reporters, editors, and outside validators.) Tj
+1 0 0 1 54 612 Tm (EXPERIENCE) Tj
+1 0 0 1 54 598 Tm (Ambiquest \(Jul 2025 ‚Äì Dec 2025\)) Tj
+1 0 0 1 54 584 Tm (Software Engineer Intern India) Tj
+1 0 0 1 54 570 Tm (‚Ä¢ Developed VisionWave, a machine learning-based system for forecasting trends from visual data) Tj
+1 0 0 1 54 556 Tm (using time-series modeling and regression techniques.) Tj
+1 0 0 1 54 542 Tm (‚Ä¢ Designed end-to-end pipelines including data preprocessing, feature extraction, and model) Tj
+1 0 0 1 54 528 Tm (training on large-scale visual datasets.) Tj
+1 0 0 1 54 500 Tm (PROJECTS) Tj
+1 0 0 1 54 486 Tm (OCT Medical Image Analysis \(Github\)) Tj
+1 0 0 1 54 472 Tm (Designed a hybrid deep learning framework using U-Net for segmentation and ResNet50 for) Tj
+1 0 0 1 54 458 Tm (classification of retinal diseases.) Tj
+1 0 0 1 54 444 Tm (Processed over 84,000 OCT images across multiple disease categories with advanced augmentation) Tj
+1 0 0 1 54 430 Tm (techniques.) Tj
+1 0 0 1 54 416 Tm (Achieved 97.4% classification accuracy and a Dicescore of 0.93, improving model generalization) Tj
+1 0 0 1 54 402 Tm (and reliability.) Tj
+1 0 0 1 54 374 Tm (Credit Card Fraud Detection \(Github\)) Tj
+1 0 0 1 54 360 Tm (Developed an end-to-end fraud detection pipeline on 284K+ transactions using ML \(Logistic) Tj
+1 0 0 1 54 346 Tm (Regression, Random Forest, SVM, XGBoost\) and a custom deep learning CCNN model.) Tj
+1 0 0 1 54 332 Tm (Handled extreme class imbalance \(0.17% fraud\) using SMOTE and feature engineering, improving) Tj
+1 0 0 1 54 318 Tm (model learning and detection capability.) Tj
+1 0 0 1 54 304 Tm (Achieved strong performance with CCNN \(PR-AUC: 0.90) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R >> >> /Contents 4 0 R >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000142 00000 n 
+0000000191 00000 n 
+0000002475 00000 n 
+trailer
+<< /Size 6 /Root 3 0 R >>
+startxref
+2601
+%%EOF
