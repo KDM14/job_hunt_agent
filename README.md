@@ -74,4 +74,14 @@ streamlit run dashboard.py
 
 - **No Jobs Found**: Job boards frequently change their HTML structure or implement rate-limiting. `jobspy` handles most of this, but if it fails, try running the script again later, or broaden your search terms in the `.env` file.
 - **Claude API Errors**: Ensure your Anthropic account has billing set up and sufficient credits.
-- **Email Errors**: If you get SMTP authentication errors, double-check that you generated an App Password specifically for this script and that 2-Step Verification is enabled on your Google account.
+- **Email Errors**: If you get SMTP authentication errors, double-check that you generated an App Password specifically for this script and that 2-Step Verification is enabled on your Google account.##
+## Screenshots 
+
+<img width="785" height="310" alt="Screenshot 2026-06-09 at 5 20 04 PM" src="https://github.com/user-attachments/assets/04532edd-0330-4d54-85ca-91f5c06ee3a1" />
+<img width="1695" height="1033" alt="Screenshot 2026-06-09 at 5 22 30 PM" src="https://github.com/user-attachments/assets/0dbba2fa-b01b-4b6d-b496-ff593eb0ddca" />
+<img width="1682" height="962" alt="Screenshot 2026-06-09 at 5 27 20 PM" src="https://github.com/user-attachments/assets/dac47150-e56e-441d-842c-11ab9f98eb75" />
+<img width="1697" height="966" alt="Screenshot 2026-06-09 at 5 27 39 PM" src="https://github.com/user-attachments/assets/6fe85039-07c5-438c-805c-c74c00e5b0ad" />
+
+
+https://github.com/user-attachments/assets/1e6f743c-5523-44a3-94cb-61ef2512b176
+
